@@ -1,3 +1,4 @@
+![CI/CD Space_LAB-5](https://github.com/dakim-hash/Space_LAB-5/actions/workflows/deploy.yml/badge.svg)
 # Лабораторная работа №5. Организация репозитория в системе управления версиями Git
 
 Учебный репозиторий для практики работы с Git и GitHub в рамках курса «Информатика».
